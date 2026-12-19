@@ -26,9 +26,26 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer literal: %d\n", 10);
+    printf("Float literal: %f\n", 3.14);
+    printf("Character literal: %c\n", 'A');
+    printf("String literal: %s\n", "Hello C");
+
+    return 0;
+}
+
 # Output:
+<img width="702" height="249" alt="WhatsApp Image 2026-12-19 at 11 21 34 AM" src="https://github.com/user-attachments/assets/deffd52f-6cb6-4039-b4bb-b9e122004ca6" />
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
+
 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -57,7 +74,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Value of PI = %.5f\n", PI);
+    printf("Value of DAYS = %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+<img width="711" height="187" alt="WhatsApp Image 2026-12-19 at 11 22 40 AM" src="https://github.com/user-attachments/assets/e558a8fe-82e8-470f-8dde-59cf048fdc93" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,7 +112,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int age = 19;
+    float mark = 85.5;
+    double salary = 25000.75;
+    char grade = 'A';
+
+    printf("Integer = %d\n", age);
+    printf("Float = %.2f\n", mark);
+    printf("Double = %.2lf\n", salary);
+    printf("Character = %c\n", grade);
+
+    return 0;
+}
 # Output:
+<img width="602" height="256" alt="WhatsApp Image 2026-12-19 at 11 23 17 AM" src="https://github.com/user-attachments/assets/ae7dd2c2-896e-4d84-8f2d-f463cb0cddf1" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -120,7 +169,38 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left shift = %d\n", a << b);
+    printf("Right shift = %d\n", a >> b);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
 # Output:
+<img width="513" height="528" alt="WhatsApp Image 2026-12-19 at 11 24 39 AM" src="https://github.com/user-attachments/assets/29e35ef0-7a04-4d8a-a6f0-135d314d9591" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +245,34 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    (ch >= '0' && ch <= '9') ?
+    printf("Digit") :
+
+    ((ch >= 'A' && ch <= 'Z') ||
+     (ch >= 'a' && ch <= 'z')) ?
+
+    ((ch == 'a' || ch == 'e' || ch == 'i' ||
+      ch == 'o' || ch == 'u' || ch == 'A' ||
+      ch == 'E' || ch == 'I' || ch == 'O' ||
+      ch == 'U') ?
+      printf("Vowel") : printf("Consonant")) :
+
+    printf("Special Symbol");
+
+    return 0;
+}
 # Output:
+<img width="725" height="212" alt="WhatsApp Image 2026-12-19 at 11 25 16 AM" src="https://github.com/user-attachments/assets/0f3ab7fb-5c0b-49f6-bf8a-8e187fd36c30" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
